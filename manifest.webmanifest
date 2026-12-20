@@ -1,0 +1,9 @@
+{
+  "name": "RAVER WORLD",
+  "short_name": "RAVER",
+  "start_url": "./#home",
+  "display": "standalone",
+  "background_color": "#0b080a",
+  "theme_color": "#10090c",
+  "description": "More Than Music. A Lifestyle."
+}
